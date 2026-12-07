@@ -1,29 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Yassine Lbarrah | R&amp;D Engineer</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="R&amp;D Engineer at Ener-Pact specializing in infrastructure automation, cloud deployment, data analysis, and AI solutions on Azure">
+    <title>Yassine Lbarrah | R&amp;D Engineer</title>
+    <meta name="description" content="R&amp;D Engineer at Ener-Pacte specializing in infrastructure automation, cloud deployment, data analysis, and AI solutions on Azure">
     <meta property="og:title" content="Yassine Lbarrah | R&amp;D Engineer">
-    <meta property="og:description" content="R&amp;D Engineer at Ener-Pact specializing in infrastructure automation, cloud deployment, data analysis, and AI solutions on Azure">
+    <meta property="og:description" content="R&amp;D Engineer at Ener-Pacte specializing in infrastructure automation, cloud deployment, data analysis, and AI solutions on Azure">
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "Yassine Lbarrah",
-            "alternateName": ["Lbarrah Yassine","Yassine Lbarrah 's portfolio","Yassine-Lbarrah"],
-            "url": "https://lbarrahyassine.com",
-            "description": "Yassine Lbarrah - R&D Engineer at Ener-Pact"
-          }
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://lbarrahyassine.com/#website",
+                    "name": "Yassine Lbarrah",
+                    "alternateName": ["Lbarrah Yassine", "Yassine Lbarrah's portfolio", "Yassine-Lbarrah"],
+                    "url": "https://lbarrahyassine.com/",
+                    "description": "Yassine Lbarrah - R&D Engineer at Ener-Pacte",
+                    "about": { "@id": "https://lbarrahyassine.com/#person" }
+                },
+                {
+                    "@type": "Person",
+                    "@id": "https://lbarrahyassine.com/#person",
+                    "name": "Yassine Lbarrah",
+                    "url": "https://lbarrahyassine.com/",
+                    "image": "https://lbarrahyassine.com/profile1.png",
+                    "jobTitle": "R&D Engineer",
+                    "worksFor": { "@type": "Organization", "name": "Ener-Pacte" },
+                    "alumniOf": { "@type": "CollegeOrUniversity", "name": "National Institute of Statistics and Applied Economics (INSEA)" },
+                    "address": { "@type": "PostalAddress", "addressLocality": "Lyon", "addressCountry": "FR" },
+                    "knowsAbout": ["Azure", "Azure DevOps", "CI/CD", "Docker", "Snowflake", "Databricks", "Data engineering", "Agentic AI"],
+                    "sameAs": [
+                        "https://github.com/lbarrahyassine",
+                        "https://www.linkedin.com/in/yassinelbarrah"
+                    ]
+                }
+            ]
+        }
     </script>
-    <meta property="og:url" content="https://lbarrahyassine.com" />
+    <meta property="og:url" content="https://lbarrahyassine.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Yassine Lbarrah" />
+    <meta property="og:image" content="https://lbarrahyassine.com/profile1.png" />
+    <meta property="og:image:width" content="413" />
+    <meta property="og:image:height" content="406" />
+    <meta property="og:image:alt" content="Portrait of Yassine Lbarrah" />
+    <meta name="twitter:card" content="summary" />
 
-    <link rel="canonical" href="https://lbarrahyassine.com" />
+    <link rel="canonical" href="https://lbarrahyassine.com/" />
 
-    <link rel="stylesheet" href="styles.css?v=1.0.0">   
+    <!-- Apply the saved theme before the page is drawn so it never flashes. Light is the default. -->
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'dark') {
+                document.documentElement.classList.add('dark-theme');
+            }
+        } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="styles.css?v=1.1.0">   
 
     <!--favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
@@ -32,16 +67,16 @@
     <link rel="icon" href="/favicon.ico">
     <link rel="manifest" href="./favicon/site.webmanifest">
     <meta name="msapplication-TileColor" content="#da532c">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#f9f9f9">
 </head>
 <body>
     <!-- Theme Toggle Switch -->
     <div class="theme-toggle-container">
         <label class="theme-switch">
-            <input type="checkbox" id="theme-toggle">
+            <input type="checkbox" id="theme-toggle" aria-label="Dark mode">
             <span class="slider">
-                <span class="sun-icon">☀️</span>
-                <span class="moon-icon">🌙</span>
+                <span class="sun-icon" aria-hidden="true">☀️</span>
+                <span class="moon-icon" aria-hidden="true">🌙</span>
             </span>
         </label>
     </div>
@@ -54,21 +89,21 @@
                     <div class="terminal-prompt">~/$ whoami</div>
                 </div>
                 <h1>Yassine Lbarrah</h1>
-                <p>R&amp;D Engineer at Ener-Pact specializing in infrastructure automation, cloud deployment, data analysis, and agentic AI solutions on Azure.</p>
+                <p>R&amp;D Engineer at Ener-Pacte specializing in infrastructure automation, cloud deployment, data analysis, and agentic AI solutions on Azure.</p>
                 <div class="socials">
-                    <a href="https://github.com/lbarrahyassine" target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/lbarrahyassine" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
                         </svg>
                     </a>
-                    <a href="https://linkedin.com/in/yassinelbarrah" target="_blank" rel="noopener noreferrer">
+                    <a href="https://linkedin.com/in/yassinelbarrah" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                             <rect x="2" y="9" width="4" height="12"></rect>
                             <circle cx="4" cy="4" r="2"></circle>
                         </svg>
                     </a>
-                    <a href="mailto:hello@lbarrahyassine.com" class="contact-link" title="Email me">
+                    <a href="mailto:hello@lbarrahyassine.com" class="contact-link" title="Email me" aria-label="Email">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                             <polyline points="22,6 12,13 2,6"></polyline>
@@ -76,27 +111,27 @@
                     </a>
                 </div>
                 <p class="location">
-                    <a aria-label="Location: Rabat, Morocco, GMT">
+                    <span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe size-3" aria-hidden="true">
                             <circle cx="12" cy="12" r="10"></circle>
                             <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
                             <path d="M2 12h20"></path>
                         </svg>
                         Lyon, France, GMT+1
-                    </a>
+                    </span>
                 </p>
             </div>
         </div>
     </header>
    
     <section id="about">
-        <div class="section-header">About</div>
-        <p>I'm an R&amp;D Engineer at Ener-Pact, passionate about automating infrastructure, orchestrating cloud deployments, building scalable systems on Azure, and performing data analysis. My expertise spans CI/CD pipelines, containerization, infrastructure-as-code, and data engineering with agentic AI solutions.</p>
+        <h2 class="section-header">About</h2>
+        <p>I'm an R&amp;D Engineer at Ener-Pacte, passionate about automating infrastructure, orchestrating cloud deployments, building scalable systems on Azure, and performing data analysis. My expertise spans CI/CD pipelines, containerization, infrastructure-as-code, and data engineering with agentic AI solutions.</p>
         <p>Currently focused on cloud architecture, DevOps practices, data analysis, and AI-driven automation to build resilient, efficient systems.</p>
     </section>
 
     <section id="education">
-        <div class="section-header">Education</div>
+        <h2 class="section-header">Education</h2>
 
         <div class="experience-item">
             <div class="experience-title">
@@ -121,7 +156,7 @@
     </section>
 
     <section id="experience">
-        <div class="section-header">Experience</div>
+        <h2 class="section-header">Experience</h2>
 
         <div class="experience-item">
             <div class="experience-title">R&amp;D Engineer</div>
@@ -176,7 +211,7 @@
     </section>
 
     <section id="projects">
-        <div class="section-header">Projects</div>
+        <h2 class="section-header">Projects</h2>
         
         <div class="project-item">
             <div class="project-title">Mini-Pascal-Compiler</div>
@@ -191,7 +226,7 @@
         </div>
 
         <div class="project-item">
-            <div class="project-title">Voice Anonymization using Auto-encoder and Adversial Training</div>
+            <div class="project-title">Voice Anonymization using Auto-encoder and Adversarial Training</div>
             <div class="project-tech">PyTorch, Seaborn</div>
             <p>An audio anonymization algorithm based on D Vector, to modify voice characteristics while preserving intelligibility for privacy protection. This project was part of a national competition organized by Inwi at UM6P.</p>
         </div>
@@ -210,7 +245,7 @@
     </section>
 
     <section id="skills">
-        <div class="section-header">Skills</div>
+        <h2 class="section-header">Skills</h2>
         <div class="tags">
             <span class="tag">Python</span>
             <span class="tag">Java</span>
@@ -237,7 +272,7 @@
     </section>
 
     <section id="certifications">
-        <div class="section-header">Certification</div>
+        <h2 class="section-header">Certifications</h2>
         
         <div class="experience-item">
             <div class="experience-title">Microsoft Certified: Azure Administrator Associate</div>
@@ -280,7 +315,7 @@
             
             </div>
             <div class="project-links">
-                <a href="https://achieve.snowflake.com/85a8f3da-a9e2-4d32-878f-86cbdcf89faa?utm_source=whatsapp&utm_medium=social" target="_blank" rel="noopener noreferrer">
+                <a href="https://achieve.snowflake.com/85a8f3da-a9e2-4d32-878f-86cbdcf89faa" target="_blank" rel="noopener noreferrer">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                         <polyline points="15 3 21 3 21 9"></polyline>
@@ -294,7 +329,7 @@
         <div class="experience-item">
             <div class="experience-title">IBM DevOps and Software Engineering Professional Certificate</div>
             <div class="experience-company">
-                <img src="./logos/IBM_logo.svg.png" alt="Coursera" style="height: 20px; margin-right: 8px; display: inline-block; vertical-align: middle;">
+                <img src="./logos/IBM_logo.svg.png" alt="IBM" style="height: 20px; margin-right: 8px; display: inline-block; vertical-align: middle;">
                 
             </div>
             <div class="project-links">
@@ -313,7 +348,7 @@
     </section>
 
     <section id="leadership">
-        <div class="section-header">Leadership</div>
+        <h2 class="section-header">Leadership</h2>
         <div class="experience-item">
             <div class="experience-organization"><span class="tag forum">FORUM GENI ENTREPRISES</span></div>
             <div class="experience-title">Vice-President & Head of Publications</div>
@@ -329,6 +364,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=1.0.0"></script>
+    <script src="script.js?v=1.1.0"></script>
 </body>
 </html>

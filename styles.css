@@ -1,14 +1,6 @@
+/* Light theme (default) */
 :root {
-    --bg-color: #1F1B24;
-    --text-color: #F3F4F6;
-    --accent-color: #BB86FC;
-    --accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    --secondary-color: #8892b0;
-    --border-color: #333333;
-    --box-bg-color: #030712;
-}
-
-:root.light-theme {
+    color-scheme: light;
     --bg-color: #f9f9f9;
     --text-color: #030712CC;
     --accent-color: #030712;
@@ -16,6 +8,18 @@
     --border-color: #e0e0e0;
     --box-bg-color: #f9f9f9;
     --accent-gradient: linear-gradient(135deg, #b5bac2 0%, #e7e8ea 100%); /* Grey gradient for light theme slider */
+}
+
+/* Dark theme (set by the toggle, saved in localStorage) */
+:root.dark-theme {
+    color-scheme: dark;
+    --bg-color: #1F1B24;
+    --text-color: #F3F4F6;
+    --accent-color: #BB86FC;
+    --accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --secondary-color: #8892b0;
+    --border-color: #333333;
+    --box-bg-color: #030712;
 }
 
 * {
@@ -100,12 +104,8 @@ section {
 }
 
 /* Dark mode logo inversion */
-.dark-mode-invert {
+:root.dark-theme .dark-mode-invert {
     filter: brightness(0) invert(1);
-}
-
-:root.light-theme .dark-mode-invert {
-    filter: none;
 }
 
 .experience-item, .project-item {
@@ -235,6 +235,12 @@ input:checked + .slider {
     background: var(--border-color);
 }
 
+/* The checkbox is hidden, so show keyboard focus on the slider instead */
+.theme-switch input:focus-visible + .slider {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
 input:checked + .slider:before {
     transform: translateX(50px);
 }
@@ -315,8 +321,7 @@ footer {
     display: flex;
 }
 
-.location a {
-    border-bottom: none;
+.location span {
     display: flex;
     align-items: center;
 }
@@ -368,9 +373,9 @@ footer {
 }
 
 .status-badge.accepted {
-    background-color: rgba(34, 197, 94, 0.12);
-    color: #22c55e;
-    border: 1px solid rgba(34, 197, 94, 0.45);
+    background-color: rgba(22, 163, 74, 0.1);
+    color: #15803d;
+    border: 1px solid rgba(22, 163, 74, 0.5);
     box-shadow: 0 0 8px rgba(34, 197, 94, 0.15);
 }
 
@@ -379,10 +384,22 @@ footer {
     margin-right: 2px;
 }
 
-:root.light-theme .status-badge.accepted {
-    background-color: rgba(22, 163, 74, 0.1);
-    color: #15803d;
-    border-color: rgba(22, 163, 74, 0.5);
+:root.dark-theme .status-badge.accepted {
+    background-color: rgba(34, 197, 94, 0.12);
+    color: #22c55e;
+    border-color: rgba(34, 197, 94, 0.45);
+}
+
+/* Respect visitors who ask their system for less motion */
+@media (prefers-reduced-motion: reduce) {
+    .terminal-prompt::after {
+        animation: none;
+        opacity: 1;
+    }
+
+    body, a, .slider, .slider:before {
+        transition: none;
+    }
 }
 
 /* Mobile Styles */

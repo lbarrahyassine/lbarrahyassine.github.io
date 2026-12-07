@@ -1,35 +1,34 @@
+// The starting theme is applied by the small inline script in <head>, before the
+// page is drawn, so there is no flash. Light is the default. This file keeps the
+// toggle in sync with that theme and saves the visitor's choice.
 document.addEventListener('DOMContentLoaded', function() {
     const themeToggle = document.getElementById('theme-toggle');
     const htmlElement = document.documentElement;
-    
+    const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
     // Guard clause - make sure elements exist
     if (!themeToggle) {
         console.warn('Theme toggle element not found');
         return;
     }
-    
-    // Check for saved theme preference or use default (light theme)
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    
-    // Set initial theme
-    if (savedTheme === 'light') {
-        htmlElement.classList.add('light-theme');
-        themeToggle.checked = false; // Sun should be highlighted for light theme
-    } else {
-        htmlElement.classList.remove('light-theme');
-        themeToggle.checked = true; // Moon should be highlighted for dark theme
+
+    function applyTheme(isDark) {
+        htmlElement.classList.toggle('dark-theme', isDark);
+        if (themeColorMeta) {
+            themeColorMeta.setAttribute('content', isDark ? '#1F1B24' : '#f9f9f9');
+        }
     }
-    
-    // Toggle theme when switch is clicked
+
+    // Checked = dark theme (moon), unchecked = light theme (sun)
+    themeToggle.checked = htmlElement.classList.contains('dark-theme');
+    applyTheme(themeToggle.checked);
+
     themeToggle.addEventListener('change', function() {
-        if (this.checked) {
-            // Switch to dark theme (moon highlighted)
-            htmlElement.classList.remove('light-theme');
-            localStorage.setItem('theme', 'dark');
-        } else {
-            // Switch to light theme (sun highlighted)
-            htmlElement.classList.add('light-theme');
-            localStorage.setItem('theme', 'light');
+        applyTheme(this.checked);
+        try {
+            localStorage.setItem('theme', this.checked ? 'dark' : 'light');
+        } catch (e) {
+            // Storage can be blocked (private mode); the theme still switches for this visit
         }
     });
 });

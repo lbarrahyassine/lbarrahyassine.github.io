@@ -1,5 +1,5 @@
 {
-    "name": "Yassine Lbarrah | Data & Software Engineer",
+    "name": "Yassine Lbarrah | R&D Engineer",
     "short_name": "Yassine Lbarrah",
     "icons": [
         {
@@ -13,9 +13,9 @@
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
+    "theme_color": "#f9f9f9",
+    "background_color": "#f9f9f9",
     "display": "standalone",
     "start_url": "/",
-    "description": "Portfolio of Yassine Lbarrah - Data & Software Engineer."
+    "description": "Portfolio of Yassine Lbarrah - R&D Engineer."
 }

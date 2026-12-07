@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found | Yassine Lbarrah</title>
+    <meta name="robots" content="noindex">
+
+    <!-- This page is served for any missing URL, at any depth, so every path is absolute -->
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'dark') {
+                document.documentElement.classList.add('dark-theme');
+            }
+        } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="/styles.css?v=1.1.0">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="theme-color" content="#f9f9f9">
+</head>
+<body>
+    <header>
+        <div class="terminal-header">
+            <div class="terminal-prompt">~/$ cd this-page</div>
+        </div>
+        <h1>404: Page not found</h1>
+        <p>This page doesn't exist or has moved.</p>
+        <p><a href="/">Back to the home page</a></p>
+    </header>
+</body>
+</html>
